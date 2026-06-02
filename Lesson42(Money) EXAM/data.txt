@@ -1,0 +1,3 @@
+ACC | Wallet | w1 | 450
+ACC | Debit | dc1 | 0
+ACC | Credit | cc1 | 0

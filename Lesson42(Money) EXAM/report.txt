@@ -1,0 +1,6 @@
+ACCOUNT | Wallet | w1 | 500
+IN | 500 | x
+----------------
+ACCOUNT | Debit | dc1 | 100
+IN | 100 | z
+----------------
